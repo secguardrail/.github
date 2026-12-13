@@ -23,15 +23,13 @@ SecGuardRail:        blocked by policy "Protect main"  ->  the agent sees the re
 | --- | --- | --- |
 | Claude Code | [claude-code-hooks](https://github.com/secguardrail/claude-code-hooks) | HTTP hooks in `settings.json` |
 | Cursor | [cursor-hooks](https://github.com/secguardrail/cursor-hooks) | `hooks.json` + a small hook script |
-| Codex CLI (beta, Windows) | [codex-hooks](https://github.com/secguardrail/codex-hooks) | Managed `requirements.toml`, installed by an administrator |
+| Codex CLI (Windows) | [codex-hooks](https://github.com/secguardrail/codex-hooks) | Managed `requirements.toml`, installed by an administrator |
 | Any other agent | [Policy Check API](https://secguardrail.com/docs?utm_source=github&utm_medium=org-profile&utm_campaign=docs#policy-check-api) | One HTTP call before the agent acts |
 
-Free tools:
-- [ci-guard](https://github.com/secguardrail/ci-guard): a GitHub Action that flags `--dangerously-skip-permissions`, `--yolo`, `Bash(*)` and secrets in committed agent settings. No account needed.
 
 ## Plans
 
-Free for 1 developer. Starter, Team and Business add more developers, approvals with timeout, agent discovery, retention and legal hold. [Pricing](https://secguardrail.com/?utm_source=github&utm_medium=org-profile&utm_campaign=pricing#pricing) · [Start free](https://secguardrail.com/signup?utm_source=github&utm_medium=org-profile&utm_campaign=signup) · [Design partners](https://secguardrail.com/design-partners?utm_source=github&utm_medium=org-profile&utm_campaign=design-partners)
+Free for 1 developer. Starter, Team and Business add more developers, approvals with timeout, agent discovery, retention and legal hold. [Pricing](https://secguardrail.com/?utm_source=github&utm_medium=org-profile&utm_campaign=pricing#pricing) · [Request access](https://secguardrail.com/signup?utm_source=github&utm_medium=org-profile&utm_campaign=signup) · [Design partners](https://secguardrail.com/design-partners?utm_source=github&utm_medium=org-profile&utm_campaign=design-partners)
 
 ## Guides
 
@@ -40,5 +38,7 @@ Free for 1 developer. Starter, Team and Business add more developers, approvals 
 - [Cursor hooks security](https://secguardrail.com/cursor-hooks-security?utm_source=github&utm_medium=org-profile)
 - [Codex CLI security](https://secguardrail.com/codex-security?utm_source=github&utm_medium=org-profile)
 - [MCP security for coding agents](https://secguardrail.com/mcp-security?utm_source=github&utm_medium=org-profile)
+- [Coding agent hooks vs sandbox: what each one stops](https://secguardrail.com/coding-agent-hooks-vs-sandbox?utm_source=github&utm_medium=org-profile)
+- [Prompt injection in coding agents](https://secguardrail.com/prompt-injection-coding-agents?utm_source=github&utm_medium=org-profile)
 
 Security reports: info@secguardrail.com · [secguardrail.com](https://secguardrail.com/?utm_source=github&utm_medium=org-profile)
